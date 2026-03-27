@@ -1,0 +1,18 @@
+{
+  "name": "subscription-tracker-skills",
+  "owner": {
+    "name": "Ankur Malhotra"
+  },
+  "metadata": {
+    "description": "Gmail-powered subscription renewal tracker for Claude",
+    "version": "2.0.0",
+    "license": "MIT"
+  },
+  "plugins": [
+    {
+      "name": "subscription-tracker",
+      "path": "subscription-tracker",
+      "description": "Scan Gmail to find upcoming subscription renewals, recurring payments, and billing deadlines. Presents an urgency-prioritized dashboard with spreadsheet export."
+    }
+  ]
+}
